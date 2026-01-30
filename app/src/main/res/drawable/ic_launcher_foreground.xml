@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Sync arrows icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30L54,42L66,54L54,66L54,78L78,54L54,30Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,78L54,66L42,54L54,42L54,30L30,54L54,78Z"/>
+</vector>
